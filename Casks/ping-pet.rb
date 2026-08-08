@@ -7,8 +7,7 @@ cask "ping-pet" do
   desc "Desktop companion that reacts to your Ping room (theping.chat)"
   homepage "https://theping.chat"
 
-  depends_on arch:  :arm64
-  depends_on macos: ">= :big_sur"
+  depends_on arch: :arm64
 
   app "Ping Pet.app"
 
