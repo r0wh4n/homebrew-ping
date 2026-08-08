@@ -15,4 +15,12 @@ cask "ping-pet" do
     "~/Library/Caches/chat.theping.pet",
     "~/Library/WebKit/chat.theping.pet",
   ]
+
+  caveats <<~EOS
+    Ping Pet is ad-hoc signed (not yet notarized), so install it with --no-quarantine:
+      brew install --cask --no-quarantine ping-pet
+
+    If macOS already blocked it, re-run:
+      brew reinstall --cask --no-quarantine ping-pet
+  EOS
 end
