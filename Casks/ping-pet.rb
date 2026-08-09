@@ -1,6 +1,6 @@
 cask "ping-pet" do
   version "0.1.0"
-  sha256 "b2c34683aa0c5682f6a5d256cf78af09fcdb4b292f8ed595dd134d4cc9c4ff78"
+  sha256 "c6f17bc3919a43e82f397baa6cab0dc25aa59e0ec6d90b140ec3b6a603b3cade"
 
   url "https://github.com/r0wh4n/homebrew-ping/releases/download/v#{version}/PingPet-#{version}-universal.dmg"
   name "Ping Pet"
